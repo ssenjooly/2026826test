@@ -19,27 +19,27 @@
        1. DESIGN SYSTEM & VARIABLE DEFINITIONS
        ========================================================================== */
     :root {
-      /* Midnight Scholar (Dark Mode - Default) */
-      --bg-gradient: radial-gradient(circle at 50% 50%, #0d1627 0%, #060912 100%);
-      --card-bg: rgba(13, 22, 42, 0.75);
-      --card-border: rgba(212, 175, 55, 0.35);
-      --card-border-glow: rgba(212, 175, 55, 0.15);
+      /* Bright Scholar (Light Mode - Default) */
+      --bg-gradient: radial-gradient(circle at 50% 35%, #fffdf8 0%, #f1eadf 100%);
+      --card-bg: rgba(255, 255, 255, 0.82);
+      --card-border: rgba(128, 0, 32, 0.22);
+      --card-border-glow: rgba(128, 0, 32, 0.10);
       
-      --primary-color: #d4af37; /* Royal Gold */
-      --primary-hover: #f3e5ab; /* Warm Light Gold */
-      --secondary-accent: #9a7d32;
+      --primary-color: #8f2138; /* Soft Burgundy */
+      --primary-hover: #b5445a; /* Light Burgundy */
+      --secondary-accent: #b1843c; /* Muted Gold */
       
-      --text-main: #f3f4f6; /* Off-White */
-      --text-sub: #a1a1aa; /* Cool Grey */
-      --text-gold: #e2c058;
+      --text-main: #2f2925; /* Ink */
+      --text-sub: #70675f; /* Warm Grey */
+      --text-gold: #8f6420;
       
-      --accent-success: #10b981; /* Emerald */
-      --accent-error: #ef4444; /* Crimson */
+      --accent-success: #21824b; /* Forest Green */
+      --accent-error: #c24141; /* Brick Red */
       
-      --button-bg: rgba(30, 41, 59, 0.8);
-      --button-hover: rgba(51, 65, 85, 0.9);
+      --button-bg: rgba(246, 240, 229, 0.92);
+      --button-hover: rgba(235, 224, 208, 0.98);
       
-      --shadow: 0 10px 30px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+      --shadow: 0 10px 30px rgba(91, 60, 35, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.9);
       --transition-speed: 0.35s;
     }
 
@@ -354,8 +354,8 @@
     }
 
     .mode-card {
-      background: rgba(255, 255, 255, 0.02);
-      border: 1.5px solid rgba(255, 255, 255, 0.05);
+      background: rgba(143, 33, 56, 0.035);
+      border: 1.5px solid rgba(143, 33, 56, 0.12);
       border-radius: 16px;
       padding: 24px 18px;
       text-align: center;
@@ -472,7 +472,7 @@
       justify-content: space-between;
       align-items: center;
       margin-bottom: 25px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 1px solid rgba(143, 33, 56, 0.12);
       padding-bottom: 15px;
     }
 
@@ -507,7 +507,7 @@
 
     .progress-bar-track {
       height: 6px;
-      background: rgba(255, 255, 255, 0.06);
+      background: rgba(143, 33, 56, 0.08);
       border-radius: 10px;
       overflow: hidden;
       position: relative;
@@ -523,7 +523,7 @@
 
     /* Question Panel */
     .question-card {
-      background: rgba(255, 255, 255, 0.015);
+      background: rgba(143, 33, 56, 0.025);
       border: 1px solid rgba(212, 175, 55, 0.15);
       border-radius: 16px;
       padding: 28px;
@@ -561,8 +561,8 @@
     }
 
     .choice-btn {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(143, 33, 56, 0.045);
+      border: 1px solid rgba(143, 33, 56, 0.14);
       border-radius: 12px;
       padding: 16px 20px;
       text-align: left;
@@ -596,8 +596,8 @@
       width: 28px;
       height: 28px;
       border-radius: 50%;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(143, 33, 56, 0.08);
+      border: 1px solid rgba(143, 33, 56, 0.14);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -641,7 +641,7 @@
     /* Feedback Dialogue Layer (Revealed upon selection) */
     .feedback-box {
       margin-top: 20px;
-      background: rgba(255, 255, 255, 0.025);
+      background: rgba(143, 33, 56, 0.035);
       border-left: 4px solid var(--primary-color);
       border-radius: 0 16px 16px 0;
       padding: 20px;
@@ -856,7 +856,7 @@
     .btn-secondary {
       background: var(--button-bg);
       color: var(--text-main);
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(143, 33, 56, 0.14);
     }
 
     .btn-secondary:hover {
